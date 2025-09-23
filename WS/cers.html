@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gérer mes CERs</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <!-- Header principal -->
+    <!-- Header principal -->
+    <header class="header">
+      <!-- Logo -->
+      <a href="#" class="header-logo">
+        <img src="assets/images/logos.png" alt="Archiva Logo" />
+      </a>
+
+      <!-- Navigation -->
+      <nav class="nav-links">
+        <a href="index.html">Acceuil</a>
+        <a href="CER.html">CERs</a>
+
+        <a href="#">Mes CER Favoris</a>
+        <a href="#">Gestion de CER</a>
+      </nav>
+
+      <!-- Bouton -->
+      <a href="login.html" class="btn-connexion">Connexion</a>
+    </header>
+    <!-- Bloc Hero -->
+    <section class="cer-hero">
+      <h1 class="cer-hero__title">Gérer mes CERs</h1>
+      <div class="cer-hero__actions">
+        <div class="cer-hero__filter">
+          Filtrer: <a href="#" class="cer-hero__filter-link">Tous</a>
+          <span class="cer-hero__filter-arrow"></span>
+        </div>
+        <button class="cer-hero__btn">Ajouter un CER</button>
+      </div>
+    </section>
+
+    <main class="cers">
+      <!-- Barre de recherche et tri -->
+      <section class="cers-searchbar">
+        <p class="cers-count">7 CERs au total</p>
+        <div class="cers-search">
+          <input
+            type="text"
+            placeholder="Rechercher un CER ou un auteur"
+            aria-label="Rechercher"
+          />
+        </div>
+        <div class="cers-sort">
+          <label for="sort">Trier par :</label>
+          <select id="sort" name="sort">
+            <option value="recent">Plus récents</option>
+            <option value="popular">Populaires</option>
+            <option value="author">Auteur</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Tableau des CERs -->
+      <section class="cers-table">
+        <div class="cers-table__header-row">
+          <div class="cers-table__header-cell">Titre</div>
+          <div class="cers-table__header-cell">Spécialité</div>
+          <div class="cers-table__header-cell">Niveaux</div>
+          <div class="cers-table__header-cell">
+            Date <span style="font-size: 14px">↑</span>
+          </div>
+          <div class="cers-table__header-cell">Action</div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">
+            Prosit 3.2 - Annuaire Active Directory
+          </div>
+          <div class="cers-table__body-cell">Resaux et Infra; Sécurité</div>
+          <div class="cers-table__body-cell">X3</div>
+          <div class="cers-table__body-cell">11/07/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">Prosit 1.2 - Les réseaux LAN</div>
+          <div class="cers-table__body-cell">Resaux et Infra; Sécurité</div>
+          <div class="cers-table__body-cell">X1</div>
+          <div class="cers-table__body-cell">13/02/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">
+            Prosit 4.2 - Charte d'un projet
+          </div>
+          <div class="cers-table__body-cell">Gestion de projet</div>
+          <div class="cers-table__body-cell">X4</div>
+          <div class="cers-table__body-cell">01/07/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">
+            Prosit 4.2 - Base de données analytique
+          </div>
+          <div class="cers-table__body-cell">Data</div>
+          <div class="cers-table__body-cell">X3</div>
+          <div class="cers-table__body-cell">11/07/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">Prosit 1.2 - IHM intuitives</div>
+          <div class="cers-table__body-cell">Génie-logiciel</div>
+          <div class="cers-table__body-cell">X1</div>
+          <div class="cers-table__body-cell">11/07/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">
+            SAM Gestion des ressources humaines
+          </div>
+          <div class="cers-table__body-cell">Gestion de projet</div>
+          <div class="cers-table__body-cell">X5</div>
+          <div class="cers-table__body-cell">11/09/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+        <div class="cers-table__body-row">
+          <div class="cers-table__body-cell">
+            Prosit 4.3 - Investigation numérique
+          </div>
+          <div class="cers-table__body-cell">Sécurité</div>
+          <div class="cers-table__body-cell">X3</div>
+          <div class="cers-table__body-cell">11/07/2024</div>
+          <div class="cers-table__body-cell cers-table__actions">
+            <button class="cers-table__btn-edit">Éditer</button>
+            <button class="cers-table__btn-delete">Supprimer</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h4>À propos</h4>
+          <p>Plateforme de partage de CERs pour étudiants.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <p>contact@exemple.com</p>
+        </div>
+      </div>
+      <div class="footer__copy">&copy; 2025 MonSite. Tous droits réservés.</div>
+    </footer>
+  </body>
+</html>

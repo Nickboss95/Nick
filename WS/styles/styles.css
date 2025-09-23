@@ -1,0 +1,906 @@
+/* Section Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+  padding: 4rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #262626;
+  text-decoration: none;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #262626;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff9500;
+}
+
+/* Bouton Connexion */
+.header-btn {
+  background: #ff9500;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.header-btn:hover {
+  background: #e68400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* (on pourra mettre un burger menu plus tard) */
+  }
+}
+
+/* Barre de recherche */
+.hero-search {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+
+.hero-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+  color: #262626;
+}
+
+.hero-search input::placeholder {
+  color: #90a0b7;
+}
+
+/* Titre */
+.hero h1 {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 600;
+  font-size: 2.5rem; /* ≈ 40px */
+  line-height: 1.4;
+  color: #262626;
+  margin: 0;
+}
+
+/* Sous-titre */
+.hero p {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 400;
+  font-size: 1.125rem; /* ≈ 18px */
+  line-height: 1.5;
+  color: #59595a;
+  margin: 0;
+}
+
+/* Boutons */
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-primary {
+  background: #ff9500;
+  color: #fff;
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #fff;
+  border: 1px solid #f1f1f3;
+  color: #262626;
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Boutons */
+.btn--orange {
+  background: orange;
+  color: #fff;
+}
+.btn--secondary {
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+/* SECTION PROSITS */
+.prosits__header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.prosits__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.cer-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.cer-card img {
+  display: block; /* transforme l'image en élément de bloc */
+  margin: 0 auto; /* centre horizontalement */
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  max-width: 100%; /* évite que ça déborde */
+  height: auto;
+}
+
+.cer-card__meta {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* FOOTER */
+.footer {
+  background: #f8f8f8;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}
+/* Pour que le footer reste en bas */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+footer.footer {
+  margin-top: auto;
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+.footer__col h4 {
+  margin-bottom: 0.5rem;
+}
+.footer__copy {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+/* Page de connexion */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #efa173 0%,
+    rgba(247, 201, 107, 0.79) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  padding: 2rem;
+}
+
+.login-form {
+  background: #fff;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h1 {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 32px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.login-form label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+  font-weight: 500;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #f1f1f3;
+  border-radius: 10px;
+  background: #fcfcfd;
+}
+
+.login-form .btn {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 1rem;
+  background: #ff9500;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login-form .forgot {
+  display: block;
+  margin-top: 0.5rem;
+  text-align: right;
+  color: #ff9500;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.login-form .signup {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Image à droite */
+.login-image {
+  margin-left: 3rem;
+}
+
+.login-image img {
+  max-width: 500px;
+  height: auto;
+}
+/* Page création de compte */
+.signup-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #efa173 0%,
+    rgba(247, 201, 107, 0.79) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  padding: 2rem;
+}
+
+/* Bloc formulaire */
+.signup-form {
+  background: #fff;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.signup-form h1 {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 36px;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #262626;
+}
+
+.signup-form label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+  font-weight: 500;
+  color: #262626;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #f1f1f3;
+  border-radius: 10px;
+  background: #fcfcfd;
+  margin-bottom: 1rem;
+  font-size: 16px;
+}
+
+.signup-form .btn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 1rem;
+  background: #ff9500;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.signup-form .login-link {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.signup-form .login-link a {
+  color: #ff9500;
+  text-decoration: none;
+}
+
+/* Image à droite */
+.signup-image {
+  margin-left: 3rem;
+  display: flex;
+  align-items: center;
+}
+
+.signup-image img {
+  max-width: 500px;
+  height: auto;
+}
+
+/* ===== PAGE CERs ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+}
+
+.cers {
+  padding: 2rem;
+}
+
+/* --- Barre de recherche et tri --- */
+.cers-searchbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.cers-count {
+  font-weight: bold;
+}
+
+/* Barre de recherche avec loupe */
+.cers-search {
+  position: relative;
+  flex: 1;
+}
+.cers-search input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.5rem; /* espace à gauche pour la loupe */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+/* Loupe en pseudo-élément */
+.cers-search::before {
+  content: "🔍";
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.cers-sort label {
+  margin-right: 0.5rem;
+  font-weight: bold;
+}
+
+/* --- Layout principal --- */
+.cers-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 2rem;
+}
+
+/* --- Filtres --- */
+.cers-filters {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.filter h4 {
+  margin-bottom: 0.5rem;
+}
+
+.filter label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+/* --- Grille des CER --- */
+.cers__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.cer-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cer-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.cer-card__info {
+  padding: 1rem;
+}
+
+.cer-card__meta {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 0.5rem;
+}
+
+.cer-card h3 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.cer-card__description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn--secondary {
+  background: #ffdd00f2;
+  color: white;
+}
+
+/* Footer */
+.footer {
+  background: #f8f8f8;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+.footer__col h4 {
+  margin-bottom: 0.5rem;
+}
+.footer__copy {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Responsive pour mobile */
+@media (max-width: 900px) {
+  .cers-layout {
+    grid-template-columns: 1fr;
+  }
+  .cers-filters {
+    margin-bottom: 2rem;
+  }
+  .footer__inner {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* Bloc Hero pour la liste des CERs */
+.cer-hero {
+  /* Centrage du contenu */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* aligné à gauche, mettre center si tu veux centré */
+  gap: 24px; /* espace entre les éléments */
+  padding: 2.5rem 2rem 2rem 2rem; /* espace interne */
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
+  margin-bottom: 2rem; /* espace sous le bloc */
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Titre principal du hero */
+.cer-hero__title {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333238;
+  margin: 0;
+}
+
+/* Sous-titre du hero */
+.cer-hero__desc {
+  font-size: 1.2rem;
+  color: #707683;
+  margin: 0;
+}
+
+/* Bouton d'ajout */
+.cer-hero__btn {
+  background: #ff9500;
+  color: #fff;
+  font-size: 1.1rem;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 2rem;
+  box-shadow: 0px 4px 10px rgba(16, 156, 241, 0.12);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cer-hero__btn:hover {
+  background: #e68400;
+}
+
+/* Hero CERs */
+.cer-hero {
+  background: #f9f9fb;
+  padding: 2.5rem 2rem 2rem 2rem;
+  margin-bottom: 2rem;
+  border-radius: 0;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cer-hero__title {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0e0d11;
+  margin: 0;
+  text-align: center;
+}
+
+.cer-hero__actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.cer-hero__filter {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  color: #707683;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cer-hero__filter-link {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.cer-hero__filter-arrow {
+  font-size: 1rem;
+  color: #c2cfe0;
+  margin-left: 0.2rem;
+}
+
+/* Bouton Ajouter un CER */
+.cer-hero__btn {
+  background: #ff9500;
+  color: #fff;
+  font-size: 1.1rem;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2.5rem;
+  box-shadow: 0px 4px 10px rgba(16, 156, 241, 0.12);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cer-hero__btn:hover {
+  background: #e68400;
+}
+
+/* Table principale CERs */
+.cers-table {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+  width: 100%;
+  max-width: 1392px;
+  margin: 0 auto 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
+  overflow-x: auto;
+}
+
+.cers-table__header-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 48px;
+  box-shadow: inset 0px 1px 0px #dbdbdb;
+  background: #fff;
+}
+
+.cers-table__header-cell {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 16px;
+  font-family: "Roboto", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: #333238;
+  background: #fff;
+  flex: 1 1 0;
+  min-width: 120px;
+}
+
+.cers-table__body-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 48px;
+  background: #fff;
+  box-shadow: inset 0px -1px 0px #dbdbdb;
+}
+
+.cers-table__body-cell {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 20px;
+  color: #525252;
+  flex: 1 1 0;
+  min-width: 120px;
+}
+
+/* Action buttons */
+.cers-table__actions {
+  display: flex;
+  gap: 16px;
+}
+
+.cers-table__btn-edit {
+  background: #ff9500;
+  color: #fff;
+  border: 1px solid #f5ecdf;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cers-table__btn-delete {
+  background: #ff0000;
+  color: #fff;
+  border: 1px solid #bfbfc3;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .cer-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+}
+
+/* Main container CERs */
+.cers {
+  background: #fff;
+  min-height: 1067px;
+  box-sizing: border-box;
+  position: relative;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Section Hero CERs */
+.cer-hero {
+  background: #f9f9fb;
+  min-height: 142px;
+  margin-bottom: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.5rem 2rem 2rem 2rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cer-hero__title {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #0e0d11;
+  margin: 0;
+  text-align: center;
+  min-height: 48px;
+}
+
+/* Actions: filtre + bouton */
+.cer-hero__actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Filtre à gauche */
+.cer-hero__filter {
+  display: flex;
+  align-items: center;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  color: #707683;
+  background: none;
+  border: none;
+  padding: 0;
+  gap: 0.5rem;
+  min-width: 133px;
+  height: 28px;
+}
+
+.cer-hero__filter-link {
+  color: #707683;
+  font-weight: 400;
+  font-size: 1rem;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.cer-hero__filter-arrow {
+  display: inline-block;
+  width: 10px;
+  height: 6px;
+  margin-left: 4px;
+  background: #c2cfe0;
+  clip-path: polygon(100% 0, 0 0, 50% 100%);
+  /* Utilise un triangle CSS pour la flèche */
+}
+
+/* Accent bouton "Ajouter un CER" */
+.cer-hero__btn {
+  background: #ff9500;
+  color: #fff;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2.5rem;
+  box-shadow: 0px 4px 10px rgba(16, 156, 241, 0.24);
+  min-width: 207px;
+  min-height: 69px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cer-hero__btn:hover {
+  background: #e68400;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cer-hero {
+    max-width: 100%;
+    padding: 2rem 1rem;
+  }
+  .cer-hero__actions {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+  .cer-hero__btn {
+    min-width: 100%;
+  }
+}

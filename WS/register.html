@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Créer un compte - Archiva</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div class="signup-page">
+      <!-- Formulaire -->
+      <div class="signup-form">
+        <h1>Créer un compte</h1>
+        <form>
+          <!-- Nom -->
+          <label>Nom complet</label>
+          <input type="text" placeholder="Entrez votre nom complet" required />
+
+          <!-- Email -->
+          <label>Email</label>
+          <input type="email" placeholder="Entrez votre email" required />
+
+          <!-- Niveau -->
+          <label>Niveau</label>
+          <select required>
+            <option value="">Choisir un niveau</option>
+            <option value="x1">X1</option>
+            <option value="x2">X2</option>
+            <option value="x3">X3</option>
+          </select>
+
+          <!-- Mot de passe -->
+          <label>Mot de passe</label>
+          <input
+            type="password"
+            placeholder="Entrez votre mot de passe"
+            required
+          />
+
+          <!-- Bouton -->
+          <button type="submit" class="btn">Créer un compte</button>
+        </form>
+
+        <p class="login-link">
+          Vous avez déjà un compte ? <a href="login.html">Connectez-vous</a>
+        </p>
+      </div>
+
+      <!-- Image -->
+      <div class="signup-image">
+        <img src="assets/images/signup.png" alt="Archiva Logo" />
+      </div>
+    </div>
+  </body>
+</html>
