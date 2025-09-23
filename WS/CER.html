@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liste des CERs</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <!-- Header principal -->
+    <header class="header">
+      <!-- Logo -->
+      <a href="#" class="header-logo">
+        <img src="assets/images/logos.png" alt="Archiva Logo" />
+      </a>
+
+      <!-- Navigation -->
+      <nav class="nav-links">
+        <a href="index.html">Acceuil</a>
+        <a href="CER.html">CERs</a>
+
+        <a href="#">Mes CER Favoris</a>
+        <a href="#">Gestion de CER</a>
+      </nav>
+
+      <!-- Bouton -->
+      <a href="login.html" class="btn-connexion">Connexion</a>
+    </header>
+
+    <!-- Bloc Hero CER list -->
+    <section class="cer-hero">
+      <!-- Titre principal du bloc -->
+      <h1 class="cer-hero__title">Liste des CERs</h1>
+      <!-- Sous-titre ou description -->
+      <p class="cer-hero__desc">
+        Retrouvez ici tous les CERs archivés par la communauté.
+      </p>
+      <!-- Bouton d'ajout d'un CER -->
+      <button class="cer-hero__btn">+ Ajouter un CER</button>
+    </section>
+
+    <main class="cers">
+      <!-- Barre de recherche et tri -->
+      <section class="cers-searchbar">
+        <p class="cers-count">25 CERs au total</p>
+        <div class="cers-search">
+          <input
+            type="text"
+            placeholder="Rechercher un CER ou un auteur"
+            aria-label="Rechercher"
+          />
+          <!-- La loupe est ajoutée en CSS -->
+        </div>
+        <div class="cers-sort">
+          <label for="sort">Trier par :</label>
+          <select id="sort" name="sort">
+            <option value="recent">Plus récents</option>
+            <option value="popular">Populaires</option>
+            <option value="author">Auteur</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="cers-layout">
+        <!-- Filtres latéraux -->
+        <aside class="cers-filters">
+          <section class="filter">
+            <h4>Niveaux</h4>
+            <label><input type="checkbox" /> Débutant</label>
+            <label><input type="checkbox" /> Intermédiaire</label>
+            <label><input type="checkbox" /> Avancé</label>
+          </section>
+          <section class="filter">
+            <h4>Domaines</h4>
+            <label><input type="checkbox" /> Réseau</label>
+            <label><input type="checkbox" /> Développement</label>
+            <label><input type="checkbox" /> Base de données</label>
+            <label><input type="checkbox" /> Cybersécurité</label>
+          </section>
+        </aside>
+
+        <!-- Liste des CERs -->
+        <section class="cers__grid">
+          <!-- Carte CER exemple -->
+          <article class="cer-card">
+            <img
+              src="assets/images/active-directory.png"
+              alt="Active Directory"
+            />
+            <div class="cer-card__info">
+              <p class="cer-card__meta">par Sadjo Mamadou</p>
+              <h3>Prosit 3.2 Annuaire Active Directory</h3>
+              <p class="cer-card__description">
+                L’Annuaire Active Directory (AD) est un service de gestion des
+                identités...
+              </p>
+              <button class="btn btn--secondary">Consulter le CER</button>
+            </div>
+          </article>
+          <!-- Ajoute d'autres cartes ici -->
+        </section>
+      </div>
+    </main>
+
+    <!-- SECTION PROSITS -->
+    <section class="prosits container">
+      <div class="prosits__header">
+        <h2>Les meilleurs CERs du moment</h2>
+        <p>
+          Découvrez ci-dessous les CERs les plus appréciés par notre communauté
+          d’utilisateurs.
+        </p>
+        <a href="#" class="btn btn--secondary">Voir plus</a>
+      </div>
+      <div class="prosits__grid">
+        <!-- Carte 1 -->
+        <article class="cer-card">
+          <img
+            src="assets/images/active-directory.png"
+            alt="Active Directory"
+          />
+          <div class="cer-card__info">
+            <p class="cer-card__meta">par Sadjo Mamadou</p>
+            <h3>Prosit 3.2 Annuaire Active Directory</h3>
+            <p class="cer-card__description">
+              L’Annuaire Active Directory (AD) est un service de gestion des
+              identités...
+            </p>
+            <button class="btn btn--secondary">Consulter le CER</button>
+          </div>
+        </article>
+        <!-- Carte 2 -->
+        <article class="cer-card">
+          <img src="assets/images/uml.png" alt="Modélisation UML" />
+          <div class="cer-card__info">
+            <p class="cer-card__meta">par Pauline Lock</p>
+            <h3>Prosit 2.2 Modélisation UML</h3>
+            <p class="cer-card__description">
+              Le Langage de Modélisation Unifié, l’UML, est un langage
+              graphique...
+            </p>
+            <button class="btn btn--secondary">Consulter le CER</button>
+          </div>
+        </article>
+        <!-- Carte 3 -->
+        <article class="cer-card">
+          <img
+            src="assets/images/advanced-dev.png"
+            alt="Développement avancé"
+          />
+          <div class="cer-card__info">
+            <p class="cer-card__meta">par Providence Djekoun</p>
+            <h3>Prosit 4.1 Développement avancé</h3>
+            <p class="cer-card__description">
+              Advance Web Development fait référence au processus de création de
+              sites web...
+            </p>
+            <button class="btn btn--secondary">Consulter le CER</button>
+          </div>
+        </article>
+        <!-- Carte 4 -->
+        <article class="cer-card">
+          <img src="assets/images/api.png" alt="API et Webservice" />
+          <div class="cer-card__info">
+            <p class="cer-card__meta">par Daryl Noupik</p>
+            <h3>Prosit 3.3 API et Webservice</h3>
+            <p class="cer-card__description">
+              Les API sont axées sur la communication entre applications...
+            </p>
+            <button class="btn btn--secondary">Consulter le CER</button>
+          </div>
+        </article>
+        <!-- Carte 5 -->
+        <article class="cer-card">
+          <img
+            src="assets/images/microservices.png"
+            alt="Architecture microservices"
+          />
+          <div class="cer-card__info">
+            <p class="cer-card__meta">par Providence Djekoun</p>
+            <h3>Prosit 4.5 Architecture microservices</h3>
+            <p class="cer-card__description">
+              Une architecture de microservices est un type d’application...
+            </p>
+            <button class="btn btn--secondary">Consulter le CER</button>
+          </div>
+        </article>
+        <!-- Carte 6 -->
+        <article class="cer-card">
+          <img
+            src="assets/images/distributed.png"
+            alt="Architecture distribuée"
+          />
+          <div class="cer-card__info">
+            <p class="cer-card__meta">par Sadjo Mamadou</p>
+            <h3>Prosit 4.5 Architecture distribuée</h3>
+            <p class="cer-card__description">
+              L’architecture distribuée désigne un système informatique où les
+              ressources...
+            </p>
+            <button class="btn btn--secondary">Consulter le CER</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <h4>À propos</h4>
+          <p>Plateforme de partage de CERs pour étudiants.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <p>contact@exemple.com</p>
+        </div>
+      </div>
+      <div class="footer__copy">&copy; 2025 MonSite. Tous droits réservés.</div>
+    </footer>
+  </body>
+</html>
